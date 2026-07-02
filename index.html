@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Велопаспорт — реестр и продажа б/у велосипедов</title>
+<meta name="description" content="Кликабельный прототип сервиса регистрации и продажи б/у велосипедов с верификацией владельца.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <button class="logo" data-action="nav-catalog">🚲 Велопаспорт</button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <button data-action="nav-catalog" class="nav-link active">Каталог</button>
+      <button data-action="nav-register" class="nav-link">Продать велосипед</button>
+      <button data-action="nav-cabinet" class="nav-link">Личный кабинет</button>
+    </nav>
+    <div class="demo-switcher">
+      <label for="demo-user-select">Демо-режим:</label>
+      <select id="demo-user-select" aria-label="Переключить демо-аккаунт"></select>
+    </div>
+  </div>
+</header>
+
+<main id="app" class="container" aria-live="polite"></main>
+
+<div id="toast-container"></div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Велопаспорт — кликабельный прототип (без сервера). Данные хранятся только в памяти этой вкладки браузера и исчезают при перезагрузке страницы. Документы верификации не публикуются и видны только владельцу.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
